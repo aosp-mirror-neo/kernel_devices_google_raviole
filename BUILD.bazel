@@ -53,6 +53,8 @@ _RAVIOLE_UPSTREAM_MODULES = [
     "drivers/firmware/samsung/acpm-protocol.ko",
     # acpm clocks
     "drivers/clk/samsung/clk-acpm.ko",
+    # acpm thermal
+    "drivers/thermal/samsung/exynos_acpm_thermal.ko",
     # s2mpg1x (needs acpm)
     "drivers/mfd/sec-core.ko",
     "drivers/mfd/sec-acpm.ko",
